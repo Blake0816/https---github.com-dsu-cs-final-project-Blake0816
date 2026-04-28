@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Precision Prints | Quote Request</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script defer src="/js/menu.js"></script>
+  <script defer src="/js/form.js"></script>
+</head>
+
+<body>
+<header>
+  <nav class="navbar">
+    <h1>Precision Prints</h1>
+    <button class="menu-toggle">☰</button>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/services.html">Services</a></li>
+      <li><a href="/quote.html">Request Quote</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h2>Request a Quote</h2>
+
+  <form id="quoteForm">
+    <label>
+      Name:
+      <input type="text" name="name" required>
+    </label>
+
+    <label>
+      Email:
+      <input type="email" name="email" required>
+    </label>
+
+    <label>
+      Service:
+      <select name="service">
+        <option value="printing">3D Printing</option>
+        <option value="painting">Painting</option>
+        <option value="both">Both</option>
+      </select>
+    </label>
+
+    <fieldset>
+      <legend>Urgency</legend>
+      <label><input type="radio" name="urgency" value="standard" checked> Standard</label>
+      <label><input type="radio" name="urgency" value="rush"> Rush</label>
+    </fieldset>
+
+    <label>
+      <input type="checkbox" name="prime"> Needs priming
+    </label>
+
+    <label>
+      Project Details:
+      <textarea name="details"></textarea>
+    </label>
+
+    <button type="submit">Submit Quote</button>
+  </form>
+</main>
+
+<footer>
+  <p>&copy; 2026 Precision Prints</p>
+</footer>
+</body>
+</html>
